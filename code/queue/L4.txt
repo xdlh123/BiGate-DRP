@@ -1,0 +1,4 @@
+concat_s3407|--baseline concat --seed 3407
+graph_s114514|--baseline graph --seed 114514
+pt_s114514|--baseline pt --seed 114514
+wo_supcon_s3407|--set loss.supervised_contrastive=0.0 --seed 3407

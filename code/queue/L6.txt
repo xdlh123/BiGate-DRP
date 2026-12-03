@@ -1,0 +1,3 @@
+wo_unifusion_s256|--set fusion.use_bidirectional=false --seed 256
+wo_unifusion_s114514|--set fusion.use_bidirectional=false --seed 114514
+wo_unifusion_s3407|--set fusion.use_bidirectional=false --seed 3407

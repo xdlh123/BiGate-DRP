@@ -1,0 +1,3 @@
+graph_s3407|--baseline graph --seed 3407
+pt_s3407|--baseline pt --seed 3407
+wo_unifusion_s0|--set fusion.use_bidirectional=false --seed 0

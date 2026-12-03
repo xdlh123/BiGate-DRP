@@ -1,0 +1,132 @@
+{
+  "cell_seed0": {
+    "n_train": 228436,
+    "n_val": 28416,
+    "n_test": 28416,
+    "entities": {
+      "train": 1029,
+      "val": 128,
+      "test": 128
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_cell_seed0.npz"
+  },
+  "cell_seed42": {
+    "n_train": 228436,
+    "n_val": 28416,
+    "n_test": 28416,
+    "entities": {
+      "train": 1029,
+      "val": 128,
+      "test": 128
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_cell_seed42.npz"
+  },
+  "cell_seed256": {
+    "n_train": 228436,
+    "n_val": 28416,
+    "n_test": 28416,
+    "entities": {
+      "train": 1029,
+      "val": 128,
+      "test": 128
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_cell_seed256.npz"
+  },
+  "cell_seed114514": {
+    "n_train": 228436,
+    "n_val": 28416,
+    "n_test": 28416,
+    "entities": {
+      "train": 1029,
+      "val": 128,
+      "test": 128
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_cell_seed114514.npz"
+  },
+  "cell_seed3407": {
+    "n_train": 228436,
+    "n_val": 28416,
+    "n_test": 28416,
+    "entities": {
+      "train": 1029,
+      "val": 128,
+      "test": 128
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_cell_seed3407.npz"
+  },
+  "drug_seed0": {
+    "n_train": 228728,
+    "n_val": 28270,
+    "n_test": 28270,
+    "entities": {
+      "train": 178,
+      "val": 22,
+      "test": 22
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_drug_seed0.npz"
+  },
+  "drug_seed42": {
+    "n_train": 228729,
+    "n_val": 28269,
+    "n_test": 28270,
+    "entities": {
+      "train": 178,
+      "val": 22,
+      "test": 22
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_drug_seed42.npz"
+  },
+  "drug_seed256": {
+    "n_train": 228728,
+    "n_val": 28270,
+    "n_test": 28270,
+    "entities": {
+      "train": 178,
+      "val": 22,
+      "test": 22
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_drug_seed256.npz"
+  },
+  "drug_seed114514": {
+    "n_train": 228729,
+    "n_val": 28269,
+    "n_test": 28270,
+    "entities": {
+      "train": 178,
+      "val": 22,
+      "test": 22
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_drug_seed114514.npz"
+  },
+  "drug_seed3407": {
+    "n_train": 228729,
+    "n_val": 28269,
+    "n_test": 28270,
+    "entities": {
+      "train": 178,
+      "val": 22,
+      "test": 22
+    },
+    "leakage_train_vs_valtest": 0,
+    "overlap_val_test": 0,
+    "file": "/path/to/project/shared_splits/cold_drug_seed3407.npz"
+  }
+}

@@ -1,0 +1,2 @@
+wo_supcon_s0|--set loss.supervised_contrastive=0.0 --seed 0
+wo_supcon_s256|--set loss.supervised_contrastive=0.0 --seed 256

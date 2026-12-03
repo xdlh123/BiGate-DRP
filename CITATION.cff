@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, the data splits or the result files, please cite this repository as described below."
+type: software
+title: "BiGate-DRP: Bidirectional Gating and Cross-Attention Fusion with Pretrained Molecular Priors for Drug Response Prediction"
+abstract: >-
+  Reference implementation, the exact data splits, and the complete set of
+  experimental results for BiGate-DRP, a drug response prediction model that
+  fuses a graph branch over drug and cell-line similarity graphs with a branch
+  of frozen foundation-model embeddings through bidirectional gating and
+  cross-attention. The archive includes per-run metrics and per-epoch histories
+  for every configuration reported, aggregated result tables, and a
+  data-provenance writeup covering the GDSC/CCLE merge, the log-IC50 label
+  scale, and the cancer-type, pathway and feature-dimension counts.
+authors:
+  - name: "Anonymous Authors"
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT

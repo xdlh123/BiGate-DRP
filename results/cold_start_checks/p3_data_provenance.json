@@ -1,0 +1,173 @@
+{
+ "files": {
+  "GDSC.csv": {
+   "rows": 268563,
+   "cells": 1285,
+   "drugs": 209,
+   "bytes": 15997707
+  },
+  "CCLE.csv": {
+   "rows": 16705,
+   "cells": 1285,
+   "drugs": 13,
+   "bytes": 1119643
+  },
+  "new_drugresponse.csv": {
+   "rows": 285268,
+   "cells": 1285,
+   "drugs": 222,
+   "bytes": 16983653
+  }
+ },
+ "merge": {
+  "rows_sum": 285268,
+  "rows_new": 285268,
+  "pair_overlap_gdsc_ccle": 0,
+  "union_size": 285268,
+  "dup_pairs_in_new": 0,
+  "nan_value_new": 0,
+  "n_cells_new": 1285,
+  "n_drugs_new": 222,
+  "union_equals_new": true
+ },
+ "value": {
+  "all": {
+   "n": 285268,
+   "min": -10.43733,
+   "max": 11.41377,
+   "mean": 1.9000708825034702,
+   "std": 2.58966370662984,
+   "p01": -5.5168132,
+   "p05": -3.3130785,
+   "p25": 0.5719825000000001,
+   "p50": 2.39686,
+   "p75": 3.6794625,
+   "p95": 5.219511499999996,
+   "p99": 6.771856400000001
+  },
+  "GDSC": {
+   "n": 268563,
+   "min": -10.43733,
+   "max": 11.41377,
+   "mean": 1.9142481479205997,
+   "std": 2.6222408579818914,
+   "p01": -5.5604876,
+   "p05": -3.339117,
+   "p25": 0.535805,
+   "p50": 2.41634,
+   "p75": 3.7416549999999997,
+   "p95": 5.26827,
+   "p99": 6.868857000000003
+  },
+  "CCLE": {
+   "n": 16705,
+   "min": -6.59596,
+   "max": 6.99735,
+   "mean": 1.6721457743190664,
+   "std": 1.980342749922505,
+   "p01": -4.7244340000000005,
+   "p05": -2.856572,
+   "p25": 1.0492,
+   "p50": 2.23817,
+   "p75": 2.89599,
+   "p95": 3.9019879999999993,
+   "p99": 4.704061599999999
+  },
+  "unit_check": {
+   "median_ln_uM": 10.988617892027914,
+   "median_log10_uM": 249.37906942162977
+  }
+ },
+ "cancer_types": 42,
+ "cancer_type_counts_top": {
+  "Non-Small Cell Lung Carcinoma": 21534,
+  "Melanoma": 16428,
+  "Small Cell Lung Carcinoma": 15540,
+  "Colorectal Carcinoma": 14874,
+  "Breast Carcinoma": 13542,
+  "Other Solid Cancers": 13542,
+  "Ovarian Carcinoma": 13098,
+  "Glioblastoma": 11766,
+  "Pancreatic Carcinoma": 10212,
+  "Neuroblastoma": 9546
+ },
+ "n_cells": 1285,
+ "n_drugs": 222,
+ "pathways": {
+  "n_unique": 23,
+  "n_drugs_total": 222,
+  "n_drugs_mapped": 222,
+  "top": [
+   {
+    "pathway": "Other",
+    "n_drugs": 35
+   },
+   {
+    "pathway": "Other, kinases",
+    "n_drugs": 23
+   },
+   {
+    "pathway": "RTK signaling",
+    "n_drugs": 22
+   },
+   {
+    "pathway": "PI3K/MTOR signaling",
+    "n_drugs": 21
+   },
+   {
+    "pathway": "ERK MAPK signaling",
+    "n_drugs": 14
+   },
+   {
+    "pathway": "Cell cycle",
+    "n_drugs": 12
+   },
+   {
+    "pathway": "Mitosis",
+    "n_drugs": 11
+   },
+   {
+    "pathway": "Chromatin histone acetylation",
+    "n_drugs": 10
+   }
+  ]
+ },
+ "omics": {
+  "driver_transcriptomics": {
+   "cols": 595,
+   "cells": 1285
+  },
+  "driver_proteomics": {
+   "cols": 224,
+   "cells": 1285
+  },
+  "driver_methylation": {
+   "cols": 491,
+   "cells": 1285
+  },
+  "driver_crisprcas9": {
+   "cols": 562,
+   "cells": 1285
+  },
+  "cpv_transcriptomics": {
+   "cols": 99,
+   "cells": 1285
+  },
+  "cpv_proteomics": {
+   "cols": 41,
+   "cells": 1285
+  },
+  "cpv_methylation": {
+   "cols": 91,
+   "cells": 1285
+  },
+  "cpv_crisprcas9": {
+   "cols": 94,
+   "cells": 1285
+  }
+ },
+ "genes": {
+  "driver_genes_npy": 594,
+  "esm2_dim": 256
+ }
+}

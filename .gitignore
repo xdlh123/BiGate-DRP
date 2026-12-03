@@ -1,0 +1,30 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Data (not redistributable / too large) ----
+code/data/raw/
+data/raw/
+*.csv.gz
+*.h5ad
+
+# ---- Model weights ----
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+pretrained_models/
+checkpoints/
+runs/*/checkpoints/
+
+# ---- Logs & scratch ----
+*.log
+nohup.out
+_slots/
+queue/*.lock
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

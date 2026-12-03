@@ -1,0 +1,223 @@
+﻿DRUG_ID,name,targets,target_pathway
+1,Erlotinib,EGFR,EGFR signaling
+3,Rapamycin,MTORC1,PI3K/MTOR signaling
+5,Sunitinib,"PDGFR, KIT, VEGFR, FLT3, RET, CSF1R",RTK signaling
+6,PHA-665752,MET,RTK signaling
+9,MG-132,"Proteasome, CAPN1",Protein stability and degradation
+11,Paclitaxel,Microtubule stabiliser,Mitosis
+29,AZ628,BRAF,ERK MAPK signaling
+30,Sorafenib,"PDGFR, KIT, VEGFR, RAF",RTK signaling
+32,Tozasertib,"AURKA, AURKB, AURKC, others",Mitosis
+34,Imatinib,"ABL, KIT, PDGFR",RTK signaling
+35,NVP-TAE684,ALK,RTK signaling
+37,Crizotinib,"MET, ALK, ROS1",RTK signaling
+38,Saracatinib,"ABL, SRC",RTK signaling
+41,S-Trityl-L-cysteine,KIF11,Mitosis
+45,Z-LLNle-CHO,gamma-secretase,Other
+51,Dasatinib,"ABL, SRC, Ephrins, PDGFR, KIT",Other
+52,GNF-2,BCR-ABL,ABL signaling
+53,CGP-60474,"CDK1,CDK2,CDK5,CDK7,CDK9, PKC",Cell cycle
+54,CGP-082996,CDK4,Cell cycle
+55,A-770041,"LCK, FYN","Other, kinases"
+56,WH-4-023,"SRC, LCK","Other, kinases"
+59,WZ-1-84,BMX,"Other, kinases"
+60,BI-2536,"PLK1, PLK2, PLK3",Cell cycle
+62,BMS-536924,"IGF1R, IR",IGFR signaling
+63,BMS-509744,ITK,Other
+64,CMK,RSK2,ERK MAPK signaling
+71,Pyrimethamine,Dihydrofolate reductase (DHFR),Other
+83,JW-7-52-1,MTOR,PI3K/MTOR signaling
+86,A-443654,"AKT1, AKT2, AKT3",PI3K/MTOR signaling
+87,GW843682X,PLK1,Cell cycle
+88,Entinostat,"HDAC1, HDAC3",Chromatin histone acetylation
+89,Parthenolide,HDAC1,Chromatin histone acetylation
+91,GSK319347A,IKK,Other
+94,TGX221,PI3Kbeta,PI3K/MTOR signaling
+104,Bortezomib,Proteasome,Protein stability and degradation
+106,XMD8-85,"ERK5, BET",Other
+110,Seliciclib,"CDK2, CDK7, CDK9",Cell cycle
+111,Salubrinal,EIF2A,Other
+119,Lapatinib,"ERBB2, EGFR",EGFR signaling
+127,GSK269962A,"ROCK1, ROCK2",Cytoskeleton
+133,Doxorubicin,Anthracycline,DNA replication
+134,Etoposide,TOP2,DNA replication
+135,Gemcitabine,Pyrimidine antimetabolite,DNA replication
+136,Mitomycin-C,DNA crosslinker,DNA replication
+140,Vinorelbine,Microtubule destabiliser,Mitosis
+147,NSC-87877,"SHP-1 (PTPN6), SHP-2 (PTPN11)",Other
+150,Bicalutamide,AR,Hormone-related
+151,QS11,ARFGAP1,Other
+152,CP466722,ATM,Genome integrity
+154,CHIR-99021,"GSK3A, GSK3B",WNT signaling
+155,Ponatinib,"ABL, PDGFRA, VEGFR2, FGFR1, SRC, TIE2, FLT3",RTK signaling
+156,AZD6482,PI3Kbeta,PI3K/MTOR signaling
+157,JNK-9L,"JNK2, JNK3",JNK and p38 signaling
+158,PF-562271,"FAK, FAK2",Cytoskeleton
+159,HG6-64-1,BRAF,ERK MAPK signaling
+163,JQ1,"BRD2, BRD3, BRD4, BRDT",Chromatin other
+165,DMOG,HIF-PH,Metabolism
+166,FTI-277,Farnesyl-transferase (FNTA),Other
+167,OSU-03012,PDK1 (PDPK1),"Other, kinases"
+170,Shikonin,not defined,Other
+171,AKT inhibitor VIII,"AKT1, AKT2, AKT3",PI3K/MTOR signaling
+172,Embelin,XIAP,Apoptosis regulation
+173,FH535,"PPARgamma, PPARdelta",WNT signaling
+175,PAC-1,"Procaspase-3, Procaspase-7",Apoptosis regulation
+176,IPA-3,PAK1,Cytoskeleton
+177,GSK650394,"SGK2, SGK3",Other
+178,BAY-61-3606,SYK,"Other, kinases"
+179,5-Fluorouracil,Antimetabolite (DNA & RNA),Other
+180,Thapsigargin,SERCA,Other
+182,Obatoclax Mesylate,"BCL2, BCL-XL, BCL-W, MCL1",Apoptosis regulation
+184,BMS-754807,"IGF1R, IR",IGFR signaling
+185,Linsitinib,IGF1R,IGFR signaling
+186,Bexarotene,Retinioic X receptor (RXR) agonist,Other
+190,Bleomycin,dsDNA break induction,DNA replication
+192,LFM-A13,BTK,"Other, kinases"
+193,GW-2580,CSF1R,RTK signaling
+194,Luminespib,HSP90,Protein stability and degradation
+196,Phenformin,Biguanide agent,Other
+197,Bryostatin 1,PKC,"Other, kinases"
+199,Pazopanib,"CSF1R, KIT,  PDGFRA, PDGFRB",RTK signaling
+200,Dacinostat,HDAC1,Chromatin histone acetylation
+201,Epothilone B,Microtubule stabiliser,Mitosis
+202,GSK1904529A,"IGF1R, IR",IGFR signaling
+203,BMS-345541,"IKK1, IKK2","Other, kinases"
+204,Tipifarnib,Farnesyl-transferase (FNTA),Other
+205,Avagacestat,"Amyloid beta20, Amyloid beta40",Other
+206,Ruxolitinib,"JAK1, JAK2","Other, kinases"
+207,AS601245,"JNK1, JNK2, JNK2",JNK and p38 signaling
+208,Ispinesib Mesylate,KSP,Mitosis
+219,AT-7519,"CDK1, CDK2, CDK4, CDK6, CDK9",Cell cycle
+221,TAK-715,"p38alpha, p38beta",JNK and p38 signaling
+222,BX-912,PDK1 (PDPK1),PI3K/MTOR signaling
+223,ZSTK474,PI3K (class 1),PI3K/MTOR signaling
+224,AS605240,PI3Kgamma,PI3K/MTOR signaling
+226,GSK1070916,"AURKA, AURKC",Mitosis
+229,Enzastaurin,PKCB,"Other, kinases"
+230,GSK429286A,"ROCK1, ROCK2",Cytoskeleton
+238,Idelalisib,PI3Kdelta,PI3K/MTOR signaling
+245,UNC0638,G9a and GLP methyltransferases,Chromatin histone methylation
+249,Cabozantinib,"VEGFR, MET, RET, KIT, FLT1, FLT3, FLT4, TIE2,AXL","Other, kinases"
+254,Quizartinib,FLT3,RTK signaling
+255,CP724714,ERBB2,EGFR signaling
+258,STF-62247,Autophagy inducer,Other
+260,NG-25,"TAK1, MAP4K2","Other, kinases"
+262,VX-11e,ERK2,ERK MAPK signaling
+263,FR-180204,"ERK1, ERK2",ERK MAPK signaling
+265,Tubastatin A,"HDAC1, HDAC6, HDAC8",Chromatin histone acetylation
+266,Zibotentan,Endothelin-1 receptor (EDNRA),Other
+268,Sepantronium bromide,BIRC5,Apoptosis regulation
+269,NSC-207895,MDM4,p53 pathway
+271,VNLG/124,"HDAC,RAR",Chromatin histone acetylation
+272,AR-42,HDAC1,Chromatin histone acetylation
+273,CUDC-101,"HDAC1-10, EGFR, ERBB2",Other
+274,Belinostat,HDAC1,Chromatin histone acetylation
+275,I-BET-762,"BRD2, BRD3, BRD4",Chromatin other
+276,CAY10603,"HDAC1, HDAC6",Chromatin histone acetylation
+277,Linifanib,"VEGFR1, VEGFR2, VEGFR3, CSF1R, FLT3, KIT",RTK signaling
+279,BIX02189,"MEK5, ERK5",ERK MAPK signaling
+281,Alectinib,ALK,RTK signaling
+282,Pelitinib,EGFR,EGFR signaling
+283,Omipalisib,"PI3K (class 1), MTORC1, MTORC2",PI3K/MTOR signaling
+287,KIN001-244,PDK1 (PDPK1),"Other, kinases"
+288,WHI-P97,JAK3,"Other, kinases"
+290,KIN001-260,IKKB,Other
+291,KIN001-266,MAP3K8,"Other, kinases"
+292,Masitinib,"KIT, PDGFRA, PDGFRB","Other, kinases"
+293,Amuvatinib,"KIT, PDGFRA, FLT3","Other, kinases"
+294,MPS-1-IN-1,MPS1,Mitosis
+295,NVP-BHG712,EPHB4,Other
+298,OSI-930,KIT,RTK signaling
+299,OSI-027,"MTORC1, MTORC2",PI3K/MTOR signaling
+300,CX-5461,RNA Polymerase 1,Other
+301,PHA-793887,"CDK2, CDK7, CDK5",Cell cycle
+302,PI-103,"PI3Kalpha, DAPK3, CLK4, PIM3, HIPK2",PI3K/MTOR signaling
+303,PIK-93,PI3Kgamma,PI3K/MTOR signaling
+304,SB52334,ALK5,RTK signaling
+305,TPCA-1,IKK2,"Other, kinases"
+306,Fedratinib,JAK2,"Other, kinases"
+308,Foretinib,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",RTK signaling
+309,Y-39983,ROCK,Cytoskeleton
+310,YM201636,PIKFYVE,Other
+312,Tivozanib,"VEGFR1, VEGFR2, VEGFR3",RTK signaling
+326,GSK690693,"AKT1, AKT2, AKT3",PI3K/MTOR signaling
+328,SNX-2112,HSP90,Protein stability and degradation
+333,T0901317,"LXR, FXR",Other
+341,Selisistat,SIRT1,Chromatin histone acetylation
+345,KIN001-270,CDK9,Cell cycle
+1001,AICA Ribonucleotide,AMPK agonist,Metabolism
+1004,Vinblastine,Microtubule destabiliser,Mitosis
+1005,Cisplatin,DNA crosslinker,DNA replication
+1006,Cytarabine,Antimetabolite,DNA replication
+1007,Docetaxel,Microtubule stabiliser,Mitosis
+1008,Methotrexate,Antimetabolite,DNA replication
+1009,Tretinoin,Retinoic acid,Other
+1010,Gefitinib,EGFR,EGFR signaling
+1011,Navitoclax,"BCL2, BCL-XL, BCL-W",Apoptosis regulation
+1012,Vorinostat,"HDAC inhibitor Class I, IIa, IIb, IV",Chromatin histone acetylation
+1013,Nilotinib,ABL,ABL signaling
+1014,Refametinib,"MEK1, MEK2",ERK MAPK signaling
+1015,CI-1040,"MEK1, MEK2",ERK MAPK signaling
+1016,Temsirolimus,MTOR,PI3K/MTOR signaling
+1017,Olaparib,"PARP1, PARP2",Genome integrity
+1018,Veliparib,"PARP1, PARP2",Genome integrity
+1019,Bosutinib,"SRC, ABL, TEC","Other, kinases"
+1020,Lenalidomide,CRBN,Protein stability and degradation
+1021,Axitinib,"PDGFR, KIT, VEGFR",RTK signaling
+1022,AZD7762,"CHEK1, CHEK2",Cell cycle
+1023,GW441756,NTRK1,RTK signaling
+1024,Lestaurtinib,"FLT3, JAK2, NTRK1, NTRK2, NTRK3","Other, kinases"
+1025,SB216763,"GSK3A, GSK3B",WNT signaling
+1026,Tanespimycin,HSP90,Protein stability and degradation
+1028,VX-702,p38,JNK and p38 signaling
+1029,Motesanib,"VEGFR, RET, KIT, PDGFR",RTK signaling
+1030,KU-55933,ATM,Genome integrity
+1031,Elesclomol,HSP90,Protein stability and degradation
+1032,Afatinib,"ERBB2, EGFR",EGFR signaling
+1033,Vismodegib,SMO,Other
+1036,PLX-4720,BRAF,ERK MAPK signaling
+1037,BX795,"TBK1, PDK1 (PDPK1), IKK, AURKB, AURKC",Other
+1038,NU7441,DNAPK,Genome integrity
+1039,SL0101,"RSK, AURKB, PIM1, PIM3",Other
+1042,Doramapimod,"p38, JNK2",JNK and p38 signaling
+1043,JNK Inhibitor VIII,JNK,JNK and p38 signaling
+1046,Wee1 Inhibitor,"WEE1, CHEK1",Cell cycle
+1047,Nutlin-3a (-),MDM2,p53 pathway
+1049,PD173074,"FGFR1, FGFR3",RTK signaling
+1050,ZM447439,"AURKA, AURKB",Mitosis
+1052,RO-3306,CDK1,Cell cycle
+1053,MK-2206,"AKT1, AKT2",PI3K/MTOR signaling
+1054,Palbociclib,"CDK4, CDK6",Cell cycle
+1057,Dactolisib,"PI3K (Class 1), MTORC1, MTORC2",PI3K/MTOR signaling
+1058,Pictilisib,PI3K (class 1),PI3K/MTOR signaling
+1059,AZD8055,"MTORC1, MTORC2",PI3K/MTOR signaling
+1060,PD0325901,"MEK1, MEK2",ERK MAPK signaling
+1061,SB590885,BRAF,ERK MAPK signaling
+1062,Selumetinib,"MEK1, MEK2",ERK MAPK signaling
+1067,CCT007093,PPM1D,Other
+1069,EHT-1864,"RAC1, RAC2, RAC3",Cytoskeleton
+1114,Cetuximab,EGFR,EGFR signaling
+1129,PF-4708671,S6K1,PI3K/MTOR signaling
+1133,Serdemetan,MDM2,p53 pathway
+1149,TW 37,"BCL2, BCL-XL, MCL1",Apoptosis regulation
+1164,XMD8-92,MAPK7,"Other, kinases"
+1170,CCT-018159,HSP90,Protein stability and degradation
+1175,Rucaparib,"PARP1, PARP2",Genome integrity
+1194,SB505124,"ALK4, ALK5",RTK signaling
+1199,Tamoxifen,ESR1,Hormone-related
+1219,PFI-1,BRD4,Chromatin other
+1230,IOX2,EGLN1,Other
+1239,YK-4-279,RNA helicase A,Other
+1242,(5Z)-7-Oxozeaenol,TAK1,"Other, kinases"
+1243,Piperlongumine,Induces reactive oxygen species,Other
+1248,Daporinad,NAMPT,Metabolism
+1259,Talazoparib,"PARP1, PARP2",Genome integrity
+1262,UNC1215,L3MBTL3,Chromatin other
+1264,SGC0946,DOT1L,Chromatin histone methylation
+1268,XAV939,"TNKS1, TNKS2",WNT signaling
+1372,Trametinib,"MEK1, MEK2",ERK MAPK signaling
+1373,Dabrafenib,BRAF,ERK MAPK signaling
+1375,Temozolomide,DNA alkylating agent,DNA replication
+1494,SN-38,TOP1,DNA replication
+1529,Pevonedistat,NAE,Other

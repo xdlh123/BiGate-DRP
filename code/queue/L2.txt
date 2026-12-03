@@ -1,0 +1,4 @@
+concat_s256|--baseline concat --seed 256
+graph_s42|--baseline graph --seed 42
+pt_s42|--baseline pt --seed 42
+wo_supcon_s256|--set loss.supervised_contrastive=0.0 --seed 256

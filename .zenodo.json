@@ -1,0 +1,25 @@
+{
+  "title": "BiGate-DRP: Bidirectional Gating and Cross-Attention Fusion with Pretrained Molecular Priors for Drug Response Prediction",
+  "description": "<p>Reference implementation, the exact data splits, and the complete set of experimental results for BiGate-DRP, a drug response prediction model that fuses a graph branch over drug and cell-line similarity graphs with a branch of frozen foundation-model embeddings (Geneformer, MoLFormer, ESM-2) through bidirectional gating and cross-attention.</p><p>The archive contains: the training entry point and model definitions; 15 split files covering 5 random seeds, 5 cell-cold-start and 5 drug-cold-start splits; per-run metrics and full per-epoch histories for every configuration reported; aggregated result tables; and a data-provenance writeup covering the GDSC/CCLE merge (285,268 records), the log-IC50 label scale, and the cancer-type, pathway and feature-dimension counts.</p><p>Negative and non-significant results are included rather than filtered out: the ablation, cold-start and paired-test tables contain rows where the proposed model loses, and the accompanying reports state those outcomes directly.</p><p>Raw GDSC and CCLE matrices, third-party pretrained backbone weights, and training checkpoints are not redistributed here; the repository documents how to obtain them.</p>",
+  "creators": [
+    {
+      "name": "Anonymous Authors"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "drug response prediction",
+    "precision oncology",
+    "graph neural network",
+    "cross-attention",
+    "multi-omics",
+    "transfer learning",
+    "GDSC",
+    "CCLE",
+    "reproducibility"
+  ],
+  "notes": "Code is released under the MIT licence. Data splits and result files are released under CC BY 4.0. The underlying GDSC and CCLE data remain under their original terms and are not redistributed in this archive."
+}

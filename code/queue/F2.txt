@@ -1,0 +1,4 @@
+wo_supcon_s114514|--set loss.supervised_contrastive=0.0 --seed 114514
+wo_supcon_s3407|--set loss.supervised_contrastive=0.0 --seed 3407
+pt_s114514|--baseline pt --seed 114514
+pt_s3407|--baseline pt --seed 3407

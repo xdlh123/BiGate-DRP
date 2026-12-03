@@ -1,0 +1,3 @@
+graph_s0|--baseline graph --seed 0
+graph_s42|--baseline graph --seed 42
+graph_s256|--baseline graph --seed 256

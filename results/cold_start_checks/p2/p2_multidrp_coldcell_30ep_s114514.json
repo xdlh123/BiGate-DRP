@@ -1,0 +1,19 @@
+{
+ "model": "MultiDRP",
+ "scenario": "Cold-Cell",
+ "seed": 114514,
+ "epochs": 30,
+ "best_epoch": 10,
+ "best_val_r2": 0.8978808522224426,
+ "MSE": 0.6408166979110734,
+ "RMSE": 0.800510273457545,
+ "MAE": 0.5677204995656385,
+ "PCC": 0.9515980107756148,
+ "R2": 0.9047397198924949,
+ "train_seconds": 13945.062642812729,
+ "peak_gpu_MB": 14509.5078125,
+ "n_train": 228436,
+ "n_val": 28416,
+ "n_test": 28416,
+ "split_file": "cold_cell_seed114514.npz"
+}

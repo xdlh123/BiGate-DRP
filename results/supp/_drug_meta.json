@@ -1,0 +1,202 @@
+{
+  "n_drugs_total": 222,
+  "n_drugs_mapped": 222,
+  "n_drugs_missing_annotation": 0,
+  "missing_ids": [],
+  "pathway_distribution_by_drug": [
+    {
+      "pathway": "Other",
+      "n_drugs": 35
+    },
+    {
+      "pathway": "Other, kinases",
+      "n_drugs": 23
+    },
+    {
+      "pathway": "RTK signaling",
+      "n_drugs": 22
+    },
+    {
+      "pathway": "PI3K/MTOR signaling",
+      "n_drugs": 21
+    },
+    {
+      "pathway": "ERK MAPK signaling",
+      "n_drugs": 14
+    },
+    {
+      "pathway": "Cell cycle",
+      "n_drugs": 12
+    },
+    {
+      "pathway": "Mitosis",
+      "n_drugs": 11
+    },
+    {
+      "pathway": "Chromatin histone acetylation",
+      "n_drugs": 10
+    },
+    {
+      "pathway": "DNA replication",
+      "n_drugs": 10
+    },
+    {
+      "pathway": "Protein stability and degradation",
+      "n_drugs": 8
+    },
+    {
+      "pathway": "EGFR signaling",
+      "n_drugs": 7
+    },
+    {
+      "pathway": "Genome integrity",
+      "n_drugs": 7
+    },
+    {
+      "pathway": "Cytoskeleton",
+      "n_drugs": 6
+    },
+    {
+      "pathway": "JNK and p38 signaling",
+      "n_drugs": 6
+    },
+    {
+      "pathway": "Apoptosis regulation",
+      "n_drugs": 6
+    },
+    {
+      "pathway": "IGFR signaling",
+      "n_drugs": 4
+    },
+    {
+      "pathway": "WNT signaling",
+      "n_drugs": 4
+    },
+    {
+      "pathway": "Chromatin other",
+      "n_drugs": 4
+    },
+    {
+      "pathway": "Metabolism",
+      "n_drugs": 3
+    },
+    {
+      "pathway": "p53 pathway",
+      "n_drugs": 3
+    },
+    {
+      "pathway": "ABL signaling",
+      "n_drugs": 2
+    },
+    {
+      "pathway": "Hormone-related",
+      "n_drugs": 2
+    },
+    {
+      "pathway": "Chromatin histone methylation",
+      "n_drugs": 2
+    }
+  ],
+  "pathway_distribution_by_records": [
+    {
+      "pathway": "Other",
+      "n_records": 44974
+    },
+    {
+      "pathway": "Other, kinases",
+      "n_records": 29555
+    },
+    {
+      "pathway": "RTK signaling",
+      "n_records": 28270
+    },
+    {
+      "pathway": "PI3K/MTOR signaling",
+      "n_records": 26985
+    },
+    {
+      "pathway": "ERK MAPK signaling",
+      "n_records": 17990
+    },
+    {
+      "pathway": "Cell cycle",
+      "n_records": 15420
+    },
+    {
+      "pathway": "Mitosis",
+      "n_records": 14135
+    },
+    {
+      "pathway": "Chromatin histone acetylation",
+      "n_records": 12850
+    },
+    {
+      "pathway": "DNA replication",
+      "n_records": 12849
+    },
+    {
+      "pathway": "Protein stability and degradation",
+      "n_records": 10280
+    },
+    {
+      "pathway": "Genome integrity",
+      "n_records": 8995
+    },
+    {
+      "pathway": "EGFR signaling",
+      "n_records": 8995
+    },
+    {
+      "pathway": "Apoptosis regulation",
+      "n_records": 7710
+    },
+    {
+      "pathway": "JNK and p38 signaling",
+      "n_records": 7710
+    },
+    {
+      "pathway": "Cytoskeleton",
+      "n_records": 7710
+    },
+    {
+      "pathway": "WNT signaling",
+      "n_records": 5140
+    },
+    {
+      "pathway": "IGFR signaling",
+      "n_records": 5140
+    },
+    {
+      "pathway": "Chromatin other",
+      "n_records": 5140
+    },
+    {
+      "pathway": "Metabolism",
+      "n_records": 3855
+    },
+    {
+      "pathway": "p53 pathway",
+      "n_records": 3855
+    },
+    {
+      "pathway": "ABL signaling",
+      "n_records": 2570
+    },
+    {
+      "pathway": "Chromatin histone methylation",
+      "n_records": 2570
+    },
+    {
+      "pathway": "Hormone-related",
+      "n_records": 2570
+    }
+  ],
+  "log_base_check": {
+    "median_value": 2.39686,
+    "exp_median_uM": 10.988617892027914,
+    "pow10_median_uM": 249.37906942162977,
+    "frac_ln_in_1e-4_1e4": 0.9994671677159723,
+    "frac_log10_in_1e-4_1e4": 0.7733499726572907,
+    "conclusion": "ln(IC50), unit uM"
+  }
+}

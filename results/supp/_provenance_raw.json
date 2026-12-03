@@ -1,0 +1,496 @@
+{
+  "files": {
+    "GDSC.csv": {
+      "rows": 268563,
+      "cols": [
+        "DRUG_ID",
+        "CELL_ID",
+        "label",
+        "value",
+        "tissue",
+        "cancer_type"
+      ],
+      "unique_cells": 1285,
+      "unique_drugs": 209,
+      "size_bytes": 15997707
+    },
+    "CCLE.csv": {
+      "rows": 16705,
+      "cols": [
+        "DRUG_ID",
+        "CELL_ID",
+        "label",
+        "value",
+        "tissue",
+        "cancer_type",
+        "pubchem"
+      ],
+      "unique_cells": 1285,
+      "unique_drugs": 13,
+      "size_bytes": 1119643
+    },
+    "new_drugresponse.csv": {
+      "rows": 285268,
+      "cols": [
+        "DRUG_ID",
+        "CELL_ID",
+        "label",
+        "value",
+        "tissue",
+        "cancer_type"
+      ],
+      "unique_cells": 1285,
+      "unique_drugs": 222,
+      "size_bytes": 16983653
+    }
+  },
+  "merge": {
+    "gdsc_rows": 268563,
+    "ccle_rows": 16705,
+    "sum_rows": 285268,
+    "new_drugresponse_rows": 285268,
+    "overlap_pairs_gdsc_ccle": 0,
+    "dedup_kept": 285268,
+    "union_equals_ndr": true,
+    "ndr_duplicated_pairs": 0
+  },
+  "value_stats": {
+    "n": 285268,
+    "min": -10.43733,
+    "max": 11.41377,
+    "mean": 1.9000708825034702,
+    "std": 2.58966370662984,
+    "median": 2.39686,
+    "p01": -5.5168132,
+    "p25": 0.5719825000000001,
+    "p75": 3.6794625,
+    "p99": 6.771856400000001,
+    "has_negative": true,
+    "has_nan": false
+  },
+  "per_source": {
+    "gdsc": {
+      "min": -10.43733,
+      "max": 11.41377,
+      "mean": 1.9142481479205997,
+      "std": 2.6222408579818914
+    },
+    "ccle": {
+      "min": -6.59596,
+      "max": 6.99735,
+      "mean": 1.6721457743190664,
+      "std": 1.980342749922505
+    }
+  },
+  "supcon_bins_5": {
+    "quantiles": [
+      0,
+      20,
+      40,
+      60,
+      80,
+      100
+    ],
+    "boundaries": [
+      -10.43733,
+      -0.02209999999999993,
+      1.8626960000000006,
+      2.8722019999999997,
+      3.96201,
+      11.41377
+    ],
+    "bin_sizes": [
+      57054,
+      57053,
+      57054,
+      57052,
+      57055
+    ]
+  },
+  "coverage": {
+    "unique_cells": 1285,
+    "unique_drugs": 222,
+    "unique_tissue": 29,
+    "unique_cancer_type": 42
+  },
+  "cancer_type_distribution": [
+    {
+      "cancer_type": "Non-Small Cell Lung Carcinoma",
+      "n_records": 21534,
+      "n_cells": 97
+    },
+    {
+      "cancer_type": "Melanoma",
+      "n_records": 16428,
+      "n_cells": 74
+    },
+    {
+      "cancer_type": "Small Cell Lung Carcinoma",
+      "n_records": 15540,
+      "n_cells": 70
+    },
+    {
+      "cancer_type": "Colorectal Carcinoma",
+      "n_records": 14874,
+      "n_cells": 67
+    },
+    {
+      "cancer_type": "Breast Carcinoma",
+      "n_records": 13542,
+      "n_cells": 61
+    },
+    {
+      "cancer_type": "Other Solid Cancers",
+      "n_records": 13542,
+      "n_cells": 61
+    },
+    {
+      "cancer_type": "Ovarian Carcinoma",
+      "n_records": 13098,
+      "n_cells": 59
+    },
+    {
+      "cancer_type": "Glioblastoma",
+      "n_records": 11766,
+      "n_cells": 53
+    },
+    {
+      "cancer_type": "Pancreatic Carcinoma",
+      "n_records": 10212,
+      "n_cells": 46
+    },
+    {
+      "cancer_type": "Neuroblastoma",
+      "n_records": 9546,
+      "n_cells": 43
+    },
+    {
+      "cancer_type": "Kidney Carcinoma",
+      "n_records": 9324,
+      "n_cells": 42
+    },
+    {
+      "cancer_type": "Acute Myeloid Leukemia",
+      "n_records": 9102,
+      "n_cells": 41
+    },
+    {
+      "cancer_type": "B-Cell Non-Hodgkin's Lymphoma",
+      "n_records": 9102,
+      "n_cells": 41
+    },
+    {
+      "cancer_type": "Gastric Carcinoma",
+      "n_records": 8214,
+      "n_cells": 37
+    },
+    {
+      "cancer_type": "Bladder Carcinoma",
+      "n_records": 7326,
+      "n_cells": 33
+    },
+    {
+      "cancer_type": "Ewing's Sarcoma",
+      "n_records": 7326,
+      "n_cells": 33
+    },
+    {
+      "cancer_type": "Oral Cavity Carcinoma",
+      "n_records": 6882,
+      "n_cells": 31
+    },
+    {
+      "cancer_type": "Head and Neck Carcinoma",
+      "n_records": 6438,
+      "n_cells": 29
+    },
+    {
+      "cancer_type": "Esophageal Squamous Cell Carcinoma",
+      "n_records": 5994,
+      "n_cells": 27
+    },
+    {
+      "cancer_type": "Hepatocellular Carcinoma",
+      "n_records": 5550,
+      "n_cells": 25
+    },
+    {
+      "cancer_type": "B-Lymphoblastic Leukemia",
+      "n_records": 5328,
+      "n_cells": 24
+    },
+    {
+      "cancer_type": "Squamous Cell Lung Carcinoma",
+      "n_records": 4884,
+      "n_cells": 22
+    },
+    {
+      "cancer_type": "T-Lymphoblastic Leukemia",
+      "n_records": 4662,
+      "n_cells": 21
+    },
+    {
+      "cancer_type": "Mesothelioma",
+      "n_records": 4662,
+      "n_cells": 21
+    },
+    {
+      "cancer_type": "Glioma",
+      "n_records": 4440,
+      "n_cells": 20
+    },
+    {
+      "cancer_type": "Plasma Cell Myeloma",
+      "n_records": 4218,
+      "n_cells": 19
+    },
+    {
+      "cancer_type": "Thyroid Gland Carcinoma",
+      "n_records": 3996,
+      "n_cells": 18
+    },
+    {
+      "cancer_type": "Burkitt's Lymphoma",
+      "n_records": 3774,
+      "n_cells": 17
+    },
+    {
+      "cancer_type": "Cervical Carcinoma",
+      "n_records": 3552,
+      "n_cells": 16
+    },
+    {
+      "cancer_type": "Other Sarcomas",
+      "n_records": 3330,
+      "n_cells": 15
+    },
+    {
+      "cancer_type": "Endometrial Carcinoma",
+      "n_records": 3330,
+      "n_cells": 15
+    },
+    {
+      "cancer_type": "Rhabdomyosarcoma",
+      "n_records": 3328,
+      "n_cells": 15
+    },
+    {
+      "cancer_type": "Biliary Tract Carcinoma",
+      "n_records": 2886,
+      "n_cells": 13
+    },
+    {
+      "cancer_type": "Osteosarcoma",
+      "n_records": 2664,
+      "n_cells": 12
+    },
+    {
+      "cancer_type": "Non-Cancerous",
+      "n_records": 2442,
+      "n_cells": 11
+    },
+    {
+      "cancer_type": "Chronic Myelogenous Leukemia",
+      "n_records": 2442,
+      "n_cells": 11
+    },
+    {
+      "cancer_type": "Other Blood Cancers",
+      "n_records": 2220,
+      "n_cells": 10
+    },
+    {
+      "cancer_type": "Esophageal Carcinoma",
+      "n_records": 1998,
+      "n_cells": 9
+    },
+    {
+      "cancer_type": "T-Cell Non-Hodgkin's Lymphoma",
+      "n_records": 1776,
+      "n_cells": 8
+    },
+    {
+      "cancer_type": "Chondrosarcoma",
+      "n_records": 1332,
+      "n_cells": 6
+    },
+    {
+      "cancer_type": "Hodgkin's Lymphoma",
+      "n_records": 1332,
+      "n_cells": 6
+    },
+    {
+      "cancer_type": "Prostate Carcinoma",
+      "n_records": 1332,
+      "n_cells": 6
+    }
+  ],
+  "tissue_distribution": [
+    {
+      "tissue": "Lung",
+      "n_records": 48618,
+      "n_cells": 219
+    },
+    {
+      "tissue": "Haematopoietic and Lymphoid",
+      "n_records": 45732,
+      "n_cells": 206
+    },
+    {
+      "tissue": "Central Nervous System",
+      "n_records": 18870,
+      "n_cells": 85
+    },
+    {
+      "tissue": "Skin",
+      "n_records": 17760,
+      "n_cells": 80
+    },
+    {
+      "tissue": "Large Intestine",
+      "n_records": 14874,
+      "n_cells": 67
+    },
+    {
+      "tissue": "Breast",
+      "n_records": 13542,
+      "n_cells": 61
+    },
+    {
+      "tissue": "Ovary",
+      "n_records": 13320,
+      "n_cells": 60
+    },
+    {
+      "tissue": "Head and Neck",
+      "n_records": 13320,
+      "n_cells": 60
+    },
+    {
+      "tissue": "Bone",
+      "n_records": 11766,
+      "n_cells": 53
+    },
+    {
+      "tissue": "Pancreas",
+      "n_records": 10434,
+      "n_cells": 47
+    },
+    {
+      "tissue": "Kidney",
+      "n_records": 9546,
+      "n_cells": 43
+    },
+    {
+      "tissue": "Peripheral Nervous System",
+      "n_records": 9546,
+      "n_cells": 43
+    },
+    {
+      "tissue": "Soft Tissue",
+      "n_records": 8656,
+      "n_cells": 39
+    },
+    {
+      "tissue": "Stomach",
+      "n_records": 8214,
+      "n_cells": 37
+    },
+    {
+      "tissue": "Esophagus",
+      "n_records": 7992,
+      "n_cells": 36
+    },
+    {
+      "tissue": "Bladder",
+      "n_records": 7326,
+      "n_cells": 33
+    },
+    {
+      "tissue": "Liver",
+      "n_records": 5550,
+      "n_cells": 25
+    },
+    {
+      "tissue": "Thyroid",
+      "n_records": 3996,
+      "n_cells": 18
+    },
+    {
+      "tissue": "Cervix",
+      "n_records": 3774,
+      "n_cells": 17
+    },
+    {
+      "tissue": "Endometrium",
+      "n_records": 3552,
+      "n_cells": 16
+    },
+    {
+      "tissue": "Biliary Tract",
+      "n_records": 2886,
+      "n_cells": 13
+    },
+    {
+      "tissue": "Prostate",
+      "n_records": 1776,
+      "n_cells": 8
+    },
+    {
+      "tissue": "Uterus",
+      "n_records": 1110,
+      "n_cells": 5
+    },
+    {
+      "tissue": "Eye",
+      "n_records": 888,
+      "n_cells": 4
+    },
+    {
+      "tissue": "Vulva",
+      "n_records": 666,
+      "n_cells": 3
+    },
+    {
+      "tissue": "Testis",
+      "n_records": 666,
+      "n_cells": 3
+    },
+    {
+      "tissue": "Placenta",
+      "n_records": 444,
+      "n_cells": 2
+    },
+    {
+      "tissue": "Adrenal Gland",
+      "n_records": 222,
+      "n_cells": 1
+    },
+    {
+      "tissue": "Small Intestine",
+      "n_records": 222,
+      "n_cells": 1
+    }
+  ],
+  "label_col": {
+    "values": [
+      0,
+      1
+    ],
+    "n_pos": 19201,
+    "n_neg": 266067,
+    "pos_ratio": 0.06730863608957191
+  },
+  "drug_meta": {
+    "rows": 222,
+    "cols": [
+      "DRUG_ID",
+      "SMILES"
+    ],
+    "unique_drugs": 222
+  },
+  "drug_id_range": {
+    "min": 1,
+    "max": 1529
+  }
+}

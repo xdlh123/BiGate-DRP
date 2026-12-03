@@ -1,0 +1,386 @@
+{
+  "task2": {
+    "multidrp_s0": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_s42": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_s256": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "drn_s0": {
+      "done": true,
+      "r2": 0.977997
+    },
+    "drn_s42": {
+      "done": true,
+      "r2": 0.976931
+    },
+    "drn_s256": {
+      "done": true,
+      "r2": 0.980352
+    },
+    "drn_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "drn_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_s0": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_s42": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_s256": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_s3407": {
+      "done": false,
+      "r2": null
+    }
+  },
+  "task3": {
+    "full_s0": {
+      "done": true,
+      "r2": 0.9733
+    },
+    "full_s42": {
+      "done": true,
+      "r2": 0.9706
+    },
+    "full_s256": {
+      "done": true,
+      "r2": 0.9724
+    },
+    "full_s114514": {
+      "done": true,
+      "r2": 0.9712
+    },
+    "full_s3407": {
+      "done": true,
+      "r2": 0.97
+    },
+    "concat_s0": {
+      "done": false,
+      "r2": null
+    },
+    "concat_s42": {
+      "done": false,
+      "r2": null
+    },
+    "concat_s256": {
+      "done": false,
+      "r2": null
+    },
+    "concat_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "concat_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "graph_s0": {
+      "done": true,
+      "r2": 0.9703
+    },
+    "graph_s42": {
+      "done": false,
+      "r2": 0.9687
+    },
+    "graph_s256": {
+      "done": false,
+      "r2": null
+    },
+    "graph_s114514": {
+      "done": true,
+      "r2": 0.9667
+    },
+    "graph_s3407": {
+      "done": true,
+      "r2": 0.9674
+    },
+    "pt_s0": {
+      "done": false,
+      "r2": null
+    },
+    "pt_s42": {
+      "done": false,
+      "r2": null
+    },
+    "pt_s256": {
+      "done": false,
+      "r2": null
+    },
+    "pt_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "pt_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "wo_unifusion_s0": {
+      "done": true,
+      "r2": 0.9691
+    },
+    "wo_unifusion_s42": {
+      "done": true,
+      "r2": 0.9675
+    },
+    "wo_unifusion_s256": {
+      "done": true,
+      "r2": 0.9639
+    },
+    "wo_unifusion_s114514": {
+      "done": true,
+      "r2": 0.9658
+    },
+    "wo_unifusion_s3407": {
+      "done": true,
+      "r2": 0.9614
+    },
+    "wo_supcon_s0": {
+      "done": true,
+      "r2": 0.9691
+    },
+    "wo_supcon_s42": {
+      "done": true,
+      "r2": 0.9697
+    },
+    "wo_supcon_s256": {
+      "done": false,
+      "r2": null
+    },
+    "wo_supcon_s114514": {
+      "done": true,
+      "r2": 0.9716
+    },
+    "wo_supcon_s3407": {
+      "done": true,
+      "r2": 0.9633
+    }
+  },
+  "task4": {
+    "ours_coldcell_s0": {
+      "done": false,
+      "r2": null
+    },
+    "ours_coldcell_s42": {
+      "done": false,
+      "r2": null
+    },
+    "ours_coldcell_s256": {
+      "done": false,
+      "r2": null
+    },
+    "ours_coldcell_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "ours_coldcell_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_coldcell_s0": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_coldcell_s42": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_coldcell_s256": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_coldcell_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_coldcell_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "drn_coldcell_s0": {
+      "done": false,
+      "r2": null
+    },
+    "drn_coldcell_s42": {
+      "done": false,
+      "r2": null
+    },
+    "drn_coldcell_s256": {
+      "done": false,
+      "r2": null
+    },
+    "drn_coldcell_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "drn_coldcell_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_coldcell_s0": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_coldcell_s42": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_coldcell_s256": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_coldcell_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_coldcell_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "ours_colddrug_s0": {
+      "done": false,
+      "r2": null
+    },
+    "ours_colddrug_s42": {
+      "done": false,
+      "r2": null
+    },
+    "ours_colddrug_s256": {
+      "done": false,
+      "r2": null
+    },
+    "ours_colddrug_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "ours_colddrug_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_colddrug_s0": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_colddrug_s42": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_colddrug_s256": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_colddrug_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "multidrp_colddrug_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "drn_colddrug_s0": {
+      "done": false,
+      "r2": null
+    },
+    "drn_colddrug_s42": {
+      "done": false,
+      "r2": null
+    },
+    "drn_colddrug_s256": {
+      "done": false,
+      "r2": null
+    },
+    "drn_colddrug_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "drn_colddrug_s3407": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_colddrug_s0": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_colddrug_s42": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_colddrug_s256": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_colddrug_s114514": {
+      "done": false,
+      "r2": null
+    },
+    "bandrp_colddrug_s3407": {
+      "done": false,
+      "r2": null
+    }
+  },
+  "task5": {
+    "t5_L1": {
+      "done": false,
+      "r2": null
+    },
+    "t5_L2ref": {
+      "done": true,
+      "r2": 0.9706
+    },
+    "t5_L3": {
+      "done": false,
+      "r2": null
+    },
+    "t5_lam0": {
+      "done": false,
+      "r2": null
+    },
+    "t5_lam001": {
+      "done": false,
+      "r2": null
+    },
+    "t5_lam01": {
+      "done": false,
+      "r2": null
+    },
+    "t5_lam02": {
+      "done": false,
+      "r2": null
+    },
+    "t5_K3": {
+      "done": false,
+      "r2": null
+    },
+    "t5_K10": {
+      "done": false,
+      "r2": null
+    }
+  }
+}

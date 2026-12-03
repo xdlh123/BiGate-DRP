@@ -1,0 +1,2 @@
+wo_unifusion_s0|--set fusion.use_bidirectional=false --seed 0
+wo_unifusion_s256|--set fusion.use_bidirectional=false --seed 256

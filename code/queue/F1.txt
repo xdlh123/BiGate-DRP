@@ -1,0 +1,3 @@
+wo_unifusion_s114514|--set fusion.use_bidirectional=false --seed 114514
+wo_unifusion_s3407|--set fusion.use_bidirectional=false --seed 3407
+wo_supcon_s256|--set loss.supervised_contrastive=0.0 --seed 256
